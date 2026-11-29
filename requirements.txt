@@ -1,0 +1,3 @@
+streamlit>=1.36
+kiteconnect>=5.0.1
+pandas>=2.0
